@@ -23,7 +23,7 @@ Réalisé par : Ben Abdelhafidh Hazem
 
 ## Lien vers la page GitHub Pages (rendu final)
 
-
+https://github.com/HazemBenAbdelhafidh/G-n-rateur-de-mots-de-passe.git
 
 ## Nouveautés explorées
 
