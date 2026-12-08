@@ -23,7 +23,7 @@ Réalisé par : Ben Abdelhafidh Hazem
 
 ## Lien vers la page GitHub Pages (rendu final)
 
-https://VOTRE-USERNAME.github.io/NOM_PRENOM_generateur_mots_de_passe/
+
 
 ## Nouveautés explorées
 
