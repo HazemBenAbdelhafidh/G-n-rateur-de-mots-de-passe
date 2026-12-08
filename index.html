@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Générateur de mots de passe</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <h1>Générateur de mots de passe</h1>
+      <!-- 1. Zone d'affichage du mot de passe -->
+      <input type="password" id="password" readonly />
+      <!-- 2. Boutons -->
+      <button id="btn-afficher">Afficher</button>
+      <button id="btn-generer">Générer</button>
+      <button id="btn-copier">Copier</button>
+      <p class="message" id="message"></p>
+      <!-- 3. Options : longueur et types de caractères -->
+      <div class="options">
+        <label>
+          Longueur : <span id="length-value">12</span>
+          <input type="range" id="length" min="4" max="30" value="12" />
+        </label>
+        <label
+          ><input type="checkbox" id="upper" checked /> Majuscules (A-Z)</label
+        >
+        <label
+          ><input type="checkbox" id="lower" checked /> Minuscules (a-z)</label
+        >
+        <label
+          ><input type="checkbox" id="digits" checked /> Chiffres (0-9)</label
+        >
+        <label
+          ><input type="checkbox" id="symbols" checked /> Symboles (!@#)</label
+        >
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>

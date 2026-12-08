@@ -1,0 +1,177 @@
+body {
+  font-family: "Lora", serif;
+  font-size: 1.15rem; /* texte de base plus grand */
+  color: #f2ece6; /* texte blanc chaud */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 16px;
+  position: relative;
+  background: #0d0d0d; /* noir (couleur de secours) */
+}
+
+/* Image de fond floue */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url("02.jpg") center / cover no-repeat;
+  filter: blur(8px);
+  transform: scale(1.1);
+}
+
+.card {
+  background: rgba(20, 20, 20, 0.85);
+  border: 1px solid rgba(215, 38, 30, 0.35);
+  padding: 40px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 640px; /* carte plus large (était 400px) */
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.6);
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 2.2rem; /* titre plus grand */
+  text-align: center;
+  color: #d7261e; /* rouge */
+  font-weight: 700;
+}
+
+#password {
+  width: 100%;
+  padding: 16px;
+  font-size: 1.3rem; /* mot de passe plus grand */
+  font-family: ui-monospace, Consolas, monospace;
+  border: 1px solid #8c8c8c;
+  border-radius: 8px;
+  background: #0d0d0d;
+  color: #f2ece6;
+  box-sizing: border-box;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 12px;
+  font-family: "Lora", serif;
+  font-size: 1.2rem; /* texte des boutons plus grand */
+  color: #f2ece6;
+  background: #d7261e; /* bouton rouge */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.1s;
+}
+
+button:hover {
+  background: #a3150f; /* rouge foncé au survol */
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Boutons Afficher et Copier : gris */
+#btn-afficher,
+#btn-copier {
+  background: #2a2a2a;
+  border: 1px solid #8c8c8c;
+}
+
+#btn-afficher:hover,
+#btn-copier:hover {
+  background: #3d3d3d;
+}
+
+.message {
+  min-height: 1.4em;
+  margin: 14px 0;
+  text-align: center;
+  font-size: 1.1rem;
+  color: #f2ece6;
+}
+
+.options {
+  margin-top: 20px;
+  font-size: 1.15rem;
+}
+
+.options label {
+  display: block;
+  margin: 12px 0;
+}
+
+/* Cases à cocher et curseur en rouge */
+input[type="checkbox"],
+input[type="range"] {
+  accent-color: #d7261e;
+}
+
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+}
+/* ----- Animations ----- */
+@keyframes pop {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-6px);
+  }
+  75% {
+    transform: translateX(6px);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.pop {
+  animation: pop 0.35s ease;
+}
+.shake {
+  animation: shake 0.4s ease;
+}
+.pulse {
+  animation: pulse 0.4s ease;
+}
+
+/* Bouton qui se soulève au survol */
+button {
+  transition:
+    background 0.2s,
+    transform 0.15s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
